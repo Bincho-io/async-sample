@@ -6,6 +6,8 @@ function showHeader(){
 }
 
 // Function Expressions
+// 関数式
+
 const showUsers=async()=>{
     try{
     const res= await fetch("https://jsonplaceholder.typicode.com/users");
@@ -18,6 +20,7 @@ const showUsers=async()=>{
 }
 
 // Function declarations
+// 関数宣言
 
 // async function showUsers(){
 //     try{
