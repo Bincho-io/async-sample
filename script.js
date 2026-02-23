@@ -6,7 +6,8 @@ function showHeader(){
 }
 
 function showUsers(){
-    console.log("Users");
+    const res= fetch("https://jsonplaceholder.typicode.com/users");
+    console.log(res);
 }
 
 function showFooter(){
