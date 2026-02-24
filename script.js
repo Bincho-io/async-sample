@@ -1,41 +1,41 @@
 "use strict";
 
 {
-function showHeader(){
-    console.log("Header");
-}
-
-// Function Expressions
-// 関数式
-
-const showUsers=async()=>{
-    try{
-    const res= await fetch("https://jsonplaceholder.typicode.com/users");
-    const users = await res.json();
-    console.log(users);
-} catch (err){
-        console.log("Something went wrong");
-        console.log("Error log " + err);
+    function showHeader() {
+        console.log("Header");
     }
-}
 
-// Function declarations
-// 関数宣言
+    // Function Expressions
+    // 関数式
 
-// async function showUsers(){
-//     try{
-//     const res= await fetch("https://jsonplaceholder.typicode.com/users");
-//     const users = await res.json();
-//     console.log(users);
-// } catch (err){
-//         console.log("Something went wrong");
-//         console.log("Error log " + err);
-//     }
-// }
+    const showUsers = async () => {
+        try {
+            const res = await fetch("https://jsonplaceholder.typicode.com/users");
+            const users = await res.json();
+            console.log(users);
+        } catch (err) {
+            console.log("Something went wrong");
+            console.log("Error log " + err);
+        }
+    }
 
-function showFooter(){
-    console.log("Footer");
-}
+    // Function declarations
+    // 関数宣言
+
+    // async function showUsers(){
+    //     try{
+    //     const res= await fetch("https://jsonplaceholder.typicode.com/users");
+    //     const users = await res.json();
+    //     console.log(users);
+    // } catch (err){
+    //         console.log("Something went wrong");
+    //         console.log("Error log " + err);
+    //     }
+    // }
+
+    function showFooter() {
+        console.log("Footer");
+    }
 
     showHeader();
     showUsers();
