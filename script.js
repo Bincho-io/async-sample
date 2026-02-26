@@ -11,11 +11,16 @@
     const showUsers = async () => {
         try {
             const res = await fetch("https://jsonplaceholder.typicode.com/users");
+
+            if (res.status !== 200) {
+                throw new Error("Cannot fetch the data");
+            }
+
             const users = await res.json();
-            console.log(users);
+            console.log("resolved", users);
         } catch (err) {
             console.log("Something went wrong");
-            console.log("Error log " + err);
+            console.log("Error log ", err);
         }
     }
 
@@ -25,6 +30,11 @@
     // async function showUsers(){
     //     try{
     //     const res= await fetch("https://jsonplaceholder.typicode.com/users");
+
+    //         if (res.status !== 200) {
+    //             throw new Error("Cannot fetch the data");
+    //         }
+
     //     const users = await res.json();
     //     console.log(users);
     // } catch (err){
