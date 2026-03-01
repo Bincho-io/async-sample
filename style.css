@@ -1,18 +1,24 @@
 * {
-margin: 0;
-padding: 0;
-box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
-ol, ul {
-list-style: none;
+ol,
+ul {
+    list-style: none;
+}
+
+li {
+    margin-bottom: 0.5rem;
 }
 
 table {
-border-collapse: collapse;
-border-spacing: 0;
+    border-collapse: collapse;
+    border-spacing: 0;
 }
 
-img, fieldset {
-border: 0;
+img,
+fieldset {
+    border: 0;
 }
